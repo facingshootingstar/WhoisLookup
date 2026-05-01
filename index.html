@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>WhoisLookup — Domain Info Checker</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div class="app">
+    <h1 class="title">🌐 Whois<span class="accent">Lookup</span></h1>
+    <div class="search-bar">
+        <input type="text" id="domain" class="input" placeholder="Enter domain (e.g. google.com)" value="google.com">
+        <button class="btn btn-primary" onclick="lookup()">🔍 Lookup</button>
+    </div>
+    <div class="loading hidden" id="loading">⏳ Checking DNS records...</div>
+    <div class="results" id="results"></div>
+</div>
+<script src="app.js"></script>
+</body></html>
